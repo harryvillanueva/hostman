@@ -1,0 +1,11 @@
+├── core                 <-- Capa de Dominio (Reglas de negocio puras)
+│   ├── entity           <-- Clases como Request, Response, Header
+│   └── service          <-- Interfaces de servicios
+├── application          <-- Capa de Aplicación (Casos de uso)
+│   ├── usecase          <-- SendRequestUseCase, SaveHistoryUseCase
+│   └── dto              <-- Objetos para transferir datos
+└── infrastructure       <-- Capa de Infraestructura (Framework y externos)
+    ├── controller       <-- RestControllers para el Frontend
+    ├── persistence      <-- Repositorios JPA y Entidades de BD
+    ├── config           <-- Configuración de RestTemplate/WebClient
+    └── client           <-- El código que hace la petición real a internet
